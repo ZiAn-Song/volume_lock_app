@@ -1,0 +1,37 @@
+# Gradle
+.gradle/
+/build/
+
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.aar
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Local configuration
+local.properties
+.idea/
+.gradle/
+
+# Build files
+**/build/
+**/captures/
+**/generated/
+
+# Android Studio
+*.iml
+*.hprof
+*.log
+
+# Misc
+.DS_Store
+*.tmp
+*.swp
+*~

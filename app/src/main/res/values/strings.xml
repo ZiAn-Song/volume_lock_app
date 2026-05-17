@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volume Lock</string>
+    <string name="lock_volume">锁定音量</string>
+    <string name="unlock_volume">解锁音量</string>
+    <string name="current_volume">当前音量: %d</string>
+    <string name="volume_locked">音量已锁定</string>
+    <string name="volume_unlocked">音量已解锁</string>
+    <string name="service_started">音量锁定服务已启动</string>
+    <string name="service_stopped">音量锁定服务已停止</string>
+</resources>
